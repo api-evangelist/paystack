@@ -94,7 +94,7 @@ Everything profiled for Paystack is published on APIs.io rather than in this rep
 - [Paystack Transfer API](https://apis.io/apis/paystack/paystack-transfer-api/) — The Transfer API from Paystack — 10 operation(s) for transfer.
 - [Paystack Transfer Recipient API](https://apis.io/apis/paystack/paystack-transfer-recipient-api/) — The Transfer Recipient API from Paystack — 3 operation(s) for transfer recipient.
 - [Paystack Verification API](https://apis.io/apis/paystack/paystack-verification-api/) — The Verification API from Paystack — 7 operation(s) for verification.
-- [Paystack Sub Account API](https://apis.io/apis/paystack/paystack-sub-account-api/) — The Sub Account API from Paystack — 2 operation(s) for sub account.
+- [Paystack Sub Account API](https://apis.io/apis/paystack/paystack-sub-account-api/) — The Sub Account API from Paystack, for sub account.
 
 ### Published properties
 
@@ -141,12 +141,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [paystack/events](https://apis.io/channels/paystack/paystack-events/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/paystack/](https://apis.io/graphqls/paystack/paystack-graphql/)
 
 #### Agentic access (1)
 
@@ -232,6 +226,31 @@ Postman and Open Collection request collections.
 - [Paystack Accept Payments Balance Subaccount API](https://apis.io/collections/paystack/open-paystack-subaccount-api/)
 - …and 21 more published on APIs.io
 
+#### Overlays (20)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Paystack Balance Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-balance-api-phrasing-overlay/)
+- [Paystack Bulk Charge Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-bulk-charge-api-phrasing-overlay/)
+- [Paystack Charge Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-charge-api-phrasing-overlay/)
+- [Paystack Customer Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-customer-api-phrasing-overlay/)
+- [Paystack Dedicated Virtual Account Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-dedicated-virtual-account-api-phrasing-overlay/)
+- [Paystack Dispute Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-dispute-api-phrasing-overlay/)
+- [Paystack Integration Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-integration-api-phrasing-overlay/)
+- [Paystack Page Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-page-api-phrasing-overlay/)
+- [Paystack Payment Request Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-payment-request-api-phrasing-overlay/)
+- [Paystack Plan Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-plan-api-phrasing-overlay/)
+- [Paystack Product Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-product-api-phrasing-overlay/)
+- [Paystack Refund Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-refund-api-phrasing-overlay/)
+- [Paystack Settlement Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-settlement-api-phrasing-overlay/)
+- [Paystack Split Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-split-api-phrasing-overlay/)
+- [Paystack Sub Account Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-sub-account-api-phrasing-overlay/)
+- [Paystack Subscription Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-subscription-api-phrasing-overlay/)
+- [Paystack Transaction Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-transaction-api-phrasing-overlay/)
+- [Paystack Transfer Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-transfer-api-phrasing-overlay/)
+- [Paystack Transfer Recipient Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-transfer-recipient-api-phrasing-overlay/)
+- [Paystack Verification Api Phrasing Overlay](https://apis.io/overlays/paystack/paystack-verification-api-phrasing-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -278,6 +297,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://support.paystack.com/)
 - [Changelog](https://paystack.com/docs/changelog/api/)
 - [Blog](https://paystack.com/blog/)
+- [Compliance](https://paystack.com/security)
 - [Trust centre](https://paystack.com/security)
 - [Terms of service](https://paystack.com/terms)
 - [Privacy policy](https://paystack.com/privacy)
@@ -286,18 +306,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.4** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
 | Contract quality | 64.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 34.2 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 75.0 |
-| Access clarity | 68.4 |
+| Access clarity | 68.1 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 29.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -307,10 +327,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -322,8 +342,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Payments
+**Regulatory alignment 25.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paystack/](https://apis.io/providers/paystack/).
 
